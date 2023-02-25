@@ -12,7 +12,9 @@ JavaScript 中一个重要的方法就是事件委托（又叫事件代理）。
 
 addEventListener() 方法的语法如下：
 
-`addEventListener(event, function, useCapture)`
+```js
+addEventListener(event, function, useCapture)
+```
 
 如果你还想体验一把事件捕获，可以将 addEventListener 的第三个参数设置为 true。
 
