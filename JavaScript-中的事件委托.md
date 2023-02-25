@@ -109,7 +109,7 @@ $('#list').delegate('.item', 'click', function(evt){
 
 如果选择器单纯的只是使用类选择器，我们可以通过 event.target.classList 属性，判断 classList 中是否包使用含使用的选择器。但是 jQuery 的 delegate 方法的接口中使用的选择器是很灵活的，可以是类选择器，也可以是元素选择器，也可以是其它的选择器。如果为每个可能的选择器做不同的判断逻辑，那将是一个无比痛苦的事情。
 
-### ## Element.matches()
+### Element.matches()
 
 [Element.matches()](https://developer.mozilla.org/en-US/docs/Web/API/Element/matches) 这个新的方法为我们判断 DOM 元素是否与给定的选择器匹配提供了非常便捷的方式。Element.matches() 的调用方式如下：
 
